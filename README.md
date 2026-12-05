@@ -2,7 +2,7 @@
 
 # NanoPocket · Black Friday at NanoPocket – A Whole Month of Offers
 
-### Nov 24 to Dec 24 (PT). A new video face swap app, batch swap on Mac, and up to 30% off. No code to enter.
+### On now until Dec 24, 11:59 pm PT. A new video face swap app, batch swap on Mac, and up to 30% off. No code to enter.
 
 [![See All Black Friday Offers](https://img.shields.io/badge/See_All_Black_Friday_Offers-ff3d7f?style=for-the-badge)](https://nanopocket.ai/black-friday) [![Nano FaceStudio Pro 1.2](https://img.shields.io/badge/Nano_FaceStudio_Pro_1.2-5b6cff?style=for-the-badge)](https://nanopocket.ai/apps/nano-facestudio-pro-1-2) [![Nano FaceStudio V Pro](https://img.shields.io/badge/Nano_FaceStudio_V_Pro-5b6cff?style=for-the-badge)](https://nanopocket.ai/apps/nano-facestudio-v-pro) [![Credit packs](https://img.shields.io/badge/Credit_packs-5b6cff?style=for-the-badge)](https://nanopocket.ai/credits) [![Try Neo](https://img.shields.io/badge/Try_Neo-5b6cff?style=for-the-badge)](https://nanopocket.ai/neo) [![NanoPocket Website](https://img.shields.io/badge/NanoPocket_Website-111827?style=for-the-badge)](https://nanopocket.ai) [![Watch on YouTube](https://img.shields.io/badge/Watch_on_YouTube-ff0000?style=for-the-badge)](https://youtu.be/QzerheSxoDw)
 
@@ -16,12 +16,12 @@
 
 ## ✨ About NanoPocket Black Friday
 
-Black Friday at NanoPocket runs for a whole month, from Nov 24, 12:00 am PT to Dec 24, 11:59 pm PT. Every offer applies on its own at checkout, with no code to enter. This year it comes with two releases: Nano FaceStudio Pro 1.2, which swaps one face across a whole shoot and now runs natively on Apple Silicon Macs, and Nano FaceStudio V Pro, our new desktop app for video face swap on your own NVIDIA GPU.
+Black Friday at NanoPocket is on now and runs until Dec 24, 11:59 pm PT. Every offer applies on its own at checkout, with no code to enter. This year it comes with two releases: Nano FaceStudio Pro 1.2, which swaps one face across a whole shoot and now runs natively on Apple Silicon Macs, and Nano FaceStudio V Pro, our new desktop app for video face swap on your own NVIDIA GPU.
 
 - Nano FaceStudio Pro 1.2: $49.90 one-time (regular $69.90). Batch face swap, group photos, Windows and Apple Silicon Mac, and your photos stay on your computer
 - New app, Nano FaceStudio V Pro: $84.90 launch price until Dec 24, $119.90 after. Video face swap on your own NVIDIA RTX GPU, 1080p or 4K, no credits and no queue
 - Credit packs: Standard $16 (was $20), Pro $37.50 (was $50), Studio $70 (was $100). Every pack keeps all of its credits, and credits never expire
-- Neo launch week: Neo videos cost 30% fewer credits until Nov 27, 7 pm PT, and this stacks with the credit pack discount
+- Photo face swap at half price for members: once your account has bought credits, a photo face swap in Face Studio Online costs 5 credits per face instead of 10, until Dec 24
 - 30% off the other desktop apps: Nano ImageEdit and Nano VideoEnhance $13.90 (were $19.90), Nano ImageEnh and Nano VideoGen $20.90 (were $29.90)
 
 ## 🚀 Try it now
@@ -55,6 +55,6 @@ NanoPocket builds generative AI creative tools for images, video and faces. Use 
 
 ---
 
-<sub>Prices are in US dollars. Sale prices apply to purchases made from Nov 24, 12:00 am PT to Dec 24, 11:59 pm PT; earlier purchases are not repriced. The $5 Starter pack keeps its regular price. $84.90 is the launch price of Nano FaceStudio V Pro, not a discount from an earlier price, and the app has no free trial. Portraits in the FaceStudio Pro examples are AI-generated; Neo and SpotEdit clips use stock footage and photos. Use only faces and photos you have the right to use.</sub>
+<sub>Prices are in US dollars. Sale prices apply to purchases made during the sale, until Dec 24, 11:59 pm PT; earlier purchases are not repriced. The $5 Starter pack keeps its regular price. $84.90 is the launch price of Nano FaceStudio V Pro, not a discount from an earlier price, and the app has no free trial. Portraits in the FaceStudio Pro examples are AI-generated; Neo and SpotEdit clips use stock footage and photos. Use only faces and photos you have the right to use.</sub>
 
 <sub>© 2026 NanoPocket. All rights reserved. Synced automatically from https://nanopocket.ai.</sub>
